@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="288dp"
+    android:height="288dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Native Android 12+ Splash Screen icon (strictly inside 192dp inner mask circle) -->
+    <path
+        android:fillColor="#F4F4F1"
+        android:pathData="M37.48,42.31 A6.13,6.13 0 0,1 43.60,48.44 L43.60,71.07 A6.13,6.13 0 0,1 37.48,77.20 A6.13,6.13 0 0,1 31.35,71.07 L31.35,48.44 A6.13,6.13 0 0,1 37.48,42.31 Z" />
+    <path
+        android:fillColor="#FF5A36"
+        android:pathData="M54.00,30.80 A6.13,6.13 0 0,1 60.13,36.93 L60.13,59.56 A6.13,6.13 0 0,1 54.00,65.69 A6.13,6.13 0 0,1 47.87,59.56 L47.87,36.93 A6.13,6.13 0 0,1 54.00,30.80 Z" />
+    <path
+        android:fillColor="#F4F4F1"
+        android:pathData="M70.52,64.95 A6.13,6.13 0 1,1 70.51,64.95 Z" />
+</vector>

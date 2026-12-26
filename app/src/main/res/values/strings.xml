@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">My Step Count</string>
+
+    <!-- Centralized app-branded UI copy -->
+    <string name="home_footer_brand">%1$s · Hardware sensor · Offline</string>
+    <string name="permission_activity_description">Required on Android 10+ so %1$s can read your phone\'s built-in low-power step counter. No location or internet is ever used.</string>
+    <string name="history_empty_message">No recorded days yet. Walk with your phone and %1$s will automatically populate your history.</string>
+    <string name="battery_compatibility_description">%1$s counts steps using your phone\'s hardware Sensor Hub with no background service or GPS. Even if %2$s closes the app, steps are recovered the moment you open it.</string>
+
+    <!-- Home-screen widget labels, descriptions & branding -->
+    <string name="widget_small_label">My Step Count Compact (2×1)</string>
+    <string name="widget_small_description">Today\'s steps, progress bar, and goal percentage.</string>
+    <string name="widget_medium_label">My Step Count Summary (2×2)</string>
+    <string name="widget_medium_description">Steps, goal progress, distance walked, and calories.</string>
+    <string name="widget_large_label">My Step Count Dashboard (4×2)</string>
+    <string name="widget_large_description">Full daily progress, distance, calories, and weekly activity chart.</string>
+    <string name="widget_tap_to_open">Tap to open %1$s</string>
+    <string name="widget_brand_with_date">%1$s · %2$s</string>
+</resources>

@@ -1,0 +1,11 @@
+<resources>
+    <style name="Theme.Stride" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#F6F6F2</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:enforceStatusBarContrast">false</item>
+        <item name="android:enforceNavigationBarContrast">false</item>
+        <item name="android:windowSplashScreenBackground">#F6F6F2</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_splash_logo_light</item>
+    </style>
+</resources>
